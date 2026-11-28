@@ -1,7 +1,32 @@
 ---
 title: PSP Active Controls
 ---
+In Purdue Space Program, I am (going to be) GNC Theory Co-lead, working on the control theory behind our both our flight vehicles.
 
+---
+
+## ASTRA
+![ASTRA with Pablo and Robert](/img/astra_horizontal.jpg)
+
+ASTRA is a TVC propelled drone, meant to imitate our full flight vehicle, TOAD. It's our test bed for rapid prototyping, rapid testing, and general controls development. It was developed over the last year, now reaching it's final state of GNC toy.
+Our goal next semester is to have it do a backflip, testing the limits of our control stack. Our work is done in both `Matlab` and `C++`, with Matlab for basic simulations and verification, and C++ being used for flight software.
+
+My work on ASTRA has been on improving the tracking system, and improving the trajectory generation system. I created `Active Disturbance Rejection Control` software [based on this paper](https://doi.org/10.1109/TIE.2008.2011621), using `Linear Extended State Observers` in combination with our `MEKF` to determine system disturbances and control for them, augmenting our feedback loop. It improved success by 30% in `Monte Carlo Simulations`, significantly agumenting our system for the eventual FAA clearance.
+
+To read the whitepaper containing our ADRC system along with various other augmentations, with Pablo Plata, click [here](documents/RICO_GNC.pdf).
+
+We also had vibration analysis testing done at Herrick Labs on our flight computers to determine potential resonance frequencies, and develop grommets to avoid those resonance frequencies. I hand sketched a drawing of the dimensions needed, working with manufacturing leads quickly to design and manufacture the component needed for testing the day after. Didn't look the best, but was done to specifications and allowed us to test quickly.
+
+![Vibe Mount](/img/vibe_mount.jpg)
+
+---
+
+## TOAD
 ![DART Fire](/img/dart_full.jpg)
 
-To read the whitepaper I developed along with Pablo Plata, click [here](documents/RICO_GNC.pdf).
+TOAD is our true flight vehicle, which we will be competing in the Collegiate Propulsive Lander Challenge with. Right now, we are redeveloping our engine system after claiming the first milestone with TADPOLE two years ago. 
+DART is our igniter system, shown above. I've been working on engine controls for our new engine, SKIPPER, for the last two semesters, developing fluid simulations in `Simulink` to test control gains and analyzing data from TADPOLE hotfires in `Matlab`.
+
+![Skipper having channels sawed out](/img/skipper_saw.jpg)
+
+I've also been manufacturing SKIPPER! I've spent over 50 hours in our Mechanical Engineering Machine Shop this semester solely on SKIPPER. I've gotten significant experience on CNC 4 axis mills, CNC lathes, manual lathes for facing and drilling operations, and generally working in the machine shop for ages. It's been a great experience, and will let us continue stand buildup for the rest of this semester, into the spring.

@@ -1,0 +1,39 @@
+---
+---
+
+For Purdue Lunabotics, I've done both software development and organizational management in the last two years.
+
+---
+
+## Software
+
+![Crater Detection](/img/crater_detection.png)
+
+As a software member last year, my main job was developing a crater detection algorithm for our robot. It was meant to detect unfinished circles from our pointclouds, and fill them in so our path planning algorithm did not plan paths through craters.
+
+To do this, I used RANSAC from `scikitlearn` to generate ground planes. Then, finding all of the obstacles below the ground plane, I used hough transforms to locate partial circles, obtaining the center coordinates and a radius. 
+I then generated the full circle, publishing the new pointcloud through a `Nav2` topic to integrate it with the rest of our `ROS2` stack.
+
+This year, I am leading a crater detection research group, which are developing a `YOLO` algorithm to detect craters better than simple pointcloud analysis. They are currently doing data labeling, using bounding boxes for computational efficiency.
+
+I also did research on path planning algorithms for our system, chosing `S-Theta*` to minimize point turns and avoid issues faced in prior years. 
+
+The largest amount of my work was on testing and on running the systems. I spent a lot of the fall semester building our test pit, painting it and filling it with regolith. During testing season, I spent over 40 hours in our testing space with other software members, recording our autonomous operations and bug fixing. [Watch one of the runs here!](https://www.youtube.com/watch?v=brNPYn-upW8)
+
+---
+
+## Manufacturing
+
+During my first spring semester, I had access to the Mechanical Engineering Machine Shop, allowing me to create parts for different subteams, and face stock. I spent over 10 hours on manual mills and lathes learning from prior team leads about boring, flycutting, drilling, and milling. I created 1/4 of the parts for our drivetrain team, along with various deposition parts.
+
+---
+## Business Operations Lead
+
+As Business Operations Lead, my job focuses on, well, operations. A lot of my time is spent on managing social media, developing social events for the club, and writing emails to sponsors. I've sent out over 100 emails with the help of our president, obtaining 6k in financial sponsorships for the club.
+
+I use my software and mechanical engineering experience to act as a systems engineering agent, talking with the subteams and maintaining proper communication throughout the organization. Specifically, I created system hierarchy specifications for software as a competition deliverable, explaining specifically what software we would be using this year and why we made those decisions.
+
+Also, I take a lot of photos so our members can have good photos for porfolios, and for club advertising.
+![Luna members testing](/img/testing_luna.jpg)
+![Lunabotics Internship locations](/img/Internship_Graph.png)
+![Photo of Mini Bot](/img/mini_full.jpg)
