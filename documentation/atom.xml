@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://icequeen3333.github.io/documentation</id>
+    <title>Alex Chrostowski Blog</title>
+    <updated>2026-11-28T00:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://icequeen3333.github.io/documentation"/>
+    <subtitle>Alex Chrostowski Blog</subtitle>
+    <icon>https://icequeen3333.github.io/img/catpaw_favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[Introduction]]></title>
+        <id>https://icequeen3333.github.io/documentation/introduction</id>
+        <link href="https://icequeen3333.github.io/documentation/introduction"/>
+        <updated>2026-11-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This is a more in depth overview of what I've worked on, basically just documentation for me to look back on.]]></summary>
+        <content type="html"><![CDATA[<p>This is a more in depth overview of what I've worked on, basically just documentation for me to look back on.</p>
+<p>It'll get updated whenever I remember to do so!</p>]]></content>
+        <author>
+            <name>Alex Chrostowski</name>
+            <uri>https://linkedin.com/in/achrosto</uri>
+        </author>
+        <category label="Mechanical Engineering" term="Mechanical Engineering"/>
+    </entry>
+</feed>

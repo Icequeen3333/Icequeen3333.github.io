@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkalex_chrostowski=self.webpackChunkalex_chrostowski||[]).push([["668"],{6569(e,s,r){r.r(s),r.d(s,{default:()=>h});var a=r(4848);r(6540);var c=r(4164),t=r(4308),u=r(8287),l=r(2831),o=r(1085);function h(e){return(0,a.jsx)(t.e3,{className:(0,c.A)(u.G.wrapper.docsPages),children:(0,a.jsx)(o.A,{children:(0,l.v)(e.route.routes)})})}}}]);

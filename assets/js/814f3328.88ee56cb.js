@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkalex_chrostowski=self.webpackChunkalex_chrostowski||[]).push([["833"],{5513(t){t.exports=JSON.parse('{"title":"Recent posts","items":[{"title":"Introduction","permalink":"/documentation/introduction","unlisted":false,"date":"2026-11-28T00:00:00.000Z"}]}')}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkalex_chrostowski=self.webpackChunkalex_chrostowski||[]).push([["220"],{1912(s){s.exports=JSON.parse('{"blogBasePath":"/documentation","blogTitle":"Blog","authorsListPath":"/documentation/authors"}')}}]);

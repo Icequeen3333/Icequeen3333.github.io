@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkalex_chrostowski=self.webpackChunkalex_chrostowski||[]).push([["799"],{7830(e){e.exports=JSON.parse('{"tags":[{"label":"Mechanical Engineering","permalink":"/documentation/tags/meche","description":"Mechanical Engineering Projects","count":1}]}')}}]);
