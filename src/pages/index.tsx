@@ -32,7 +32,7 @@ function PersonalDescription() {
           <div className="col col--4">
             <div className="headshot">
               <img
-                src="/img/headshot.jpg"
+                src="img/headshot.jpg"
                 alt="Headshot"
                 loading="lazy"
                 width="300"
