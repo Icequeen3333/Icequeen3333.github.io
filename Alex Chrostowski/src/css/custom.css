@@ -1,0 +1,67 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #2e3b85;
+  --ifm-color-primary-dark: #295278;
+  --ifm-color-primary-darker: #274271;
+  --ifm-color-primary-darkest: #202a5d;
+  --ifm-color-primary-light: #335e92;
+  --ifm-color-primary-lighter: #356999;
+  --ifm-color-primary-lightest: #3c71ad;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  font-family:'Courier New', Courier, monospace;
+  --ifm-code-font-size: 95%;
+}
+.markdown h1{
+  font-family:'Courier New', Courier, monospace;
+}
+.markdown h2{
+  font-family:'Courier New', Courier, monospace;
+}
+
+.contentTableContainer table {
+  display: table;
+  text-align: left;
+  width: 100%;
+  margin: 0;
+}
+
+.contentTableContainer th:first-child {
+  width: 5%;
+}
+
+.contentTableContainer td:first-child {
+  text-align: right;
+}
+
+.contentTableContainer th:last-child {
+  width: 25%;
+}
+
+.docusaurus-highlight-code-line {
+  background-color: rgb(72, 77, 91);
+  display: block;
+  margin: 0 calc(-1 * var(--ifm-pre-padding));
+  padding: 0 var(--ifm-pre-padding);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #257bc2;
+  --ifm-color-primary-dark: #2155af;
+  --ifm-color-primary-darker: #1f35a5;
+  --ifm-color-primary-darkest: #1a4688;
+  --ifm-color-primary-light: #2982d5;
+  --ifm-color-primary-lighter: #3274d8;
+  --ifm-color-primary-lightest: #4f85dd;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}

@@ -29,6 +29,7 @@ const sidebars: SidebarsConfig = {
         title: 'Projects',
         description: 'Things I have developed for other groups',
         slug: '/',
+        image: ""
       },
       items: ['NASA ATMS', 'Purdue Lunabotics', 'Purdue Space Program','Purdue Solar Racing', 'Supernovae Research', 'Zeng Lab Research'],
     },

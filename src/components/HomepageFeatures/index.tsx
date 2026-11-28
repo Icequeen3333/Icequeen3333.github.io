@@ -14,10 +14,10 @@ const FeatureList: FeatureItem[] = [
     description: (
       <>
       <p>
-        My <a href="projects/Project List">personal projects</a> mostly lie with combining mechanical and software together. 
+        My <a href="docs/Project List">personal projects</a> mostly lie with combining mechanical and software together. 
       </p>
       <p>
-        A lot of my cad work is small projects done for clubs or friends. I have learned good CAD practices through <a href="projects/Purdue Solar Racing">PSR</a> (thank you Jared!) and through my other organizational members.
+        A lot of my cad work is small projects done for clubs or friends. I have learned good CAD practices through <a href="docs/Purdue Solar Racing">PSR</a> (thank you Jared!) and through my other organizational members.
       </p>
       </>
     ),
@@ -27,7 +27,7 @@ const FeatureList: FeatureItem[] = [
     description: (
       <>
         <p>
-          I am heavily involved in systems engineering and project management, even for non technical positions like <a href="projects/Purdue Lunabotics">Business Operations Lead</a>.
+          I am heavily involved in systems engineering and project management, even for non technical positions like <a href="docs/Purdue Lunabotics">Business Operations Lead</a>.
         </p>
         <p>
           I try to reach out of my intended role a lot, doing as much as I can for a given project. That doesn't mean I don't do my actual work though!

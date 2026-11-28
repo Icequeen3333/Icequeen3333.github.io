@@ -1,0 +1,26 @@
+psp:
+  name: Alex Chrostowski
+  title: PSP
+  url: https://linkedin.com/in/achrosto
+  image_url: ./img/dart.jpg
+  page: false
+  socials:
+    github: icequeen3333
+
+luna:
+  name: Alex Chrostowski
+  title: Lunabotics
+  url: https://linkedin.com/in/achrosto
+  image_url: ./img/mini_half.jpg
+  page: false
+  socials:
+    github: icequeen3333
+
+me:
+  name: Alex Chrostowski
+  title: Mechanical Engineering
+  url: https://linkedin.com/in/achrosto
+  image_url: ./img/apple-touch-icon.png
+  page: false
+  socials:
+    github: icequeen3333
