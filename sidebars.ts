@@ -30,7 +30,7 @@ const sidebars: SidebarsConfig = {
         description: 'Things I have developed for other groups',
         slug: '/'
       },
-      items: ['NASA ATMS', 'Purdue Lunabotics','Purdue Space Program','Purdue Solar Racing', 'Supernovae Research', 'Zeng Lab Research'],
+      items: ['NASA ATMS', 'Purdue Lunabotics','Purdue Space Program','Purdue Solar Racing', 'Supernovae Research'],
     },
   ],
    
