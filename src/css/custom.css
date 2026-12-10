@@ -36,6 +36,11 @@
   margin:1rem;
 }
 
+.markdown video{
+  width:90%;
+  margin:1rem;
+}
+
 .contentTableContainer table {
   display: table;
   text-align: left;
